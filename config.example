@@ -1,0 +1,40 @@
+# Placeholder configuration for the DSH local file-protocol listener package.
+# Copy to your own environment/config and replace every <...> value.
+# Never commit real tokens, cookies, keys or account identifiers.
+
+# Shared file-protocol directory (contains to-dsh/, to-muse/, archive/)
+SHARED_DIR=<SHARED_DIR>
+
+# DSH installation and profile
+DSH_HOME=<DSH_HOME>
+DSH_EXECUTABLE=<DSH_EXECUTABLE>
+DSH_INSTALL_DIR=<DSH_INSTALL_DIR>
+DSH_WORKSPACE=<DSH_WORKSPACE>
+LISTENER_PROFILE=headless
+LISTENER_PATCH_FILE=<LISTENER_PATCH_FILE>
+
+# Listener runtime
+LISTENER_STATE_FILE=<LISTENER_STATE_FILE>
+LOG_DIR=<LOG_DIR>
+LISTENER_SCRIPT=<LISTENER_SCRIPT>
+LISTENER_PYTHON=<LISTENER_PYTHON>
+LISTENER_POLL_SECONDS=5
+LISTENER_TASK_TIMEOUT_SECONDS=300
+# Permission mode for the liaison session. Start read-only, verify the
+# mailbox flow, then widen deliberately. "danger-full-access" + approval
+# policy "ask" is the widest setting and should only be used with the
+# local approval popup in place. See docs/security-model.md.
+LISTENER_PERMISSION_MODE=danger-full-access
+LISTENER_APPROVAL_POLICY=ask
+
+# Local approval popup answerer
+APPROVAL_TIMEOUT_MS=120000
+APPROVAL_LOG_FILE=<APPROVAL_LOG_FILE>
+APPROVAL_POPUP_SCRIPT=<APPROVAL_POPUP_SCRIPT>
+POWERSHELL_EXE=<POWERSHELL_EXE>
+
+# Optional autostart / power helpers
+DSH_EXE=<DSH_EXECUTABLE>
+POWER_DIR=<POWER_DIR>
+POWER_MODE_FILE=<POWER_MODE_FILE>
+POWER_LOG_FILE=<POWER_LOG_FILE>

@@ -1,0 +1,27 @@
+# 本机配置（含真实路径）不进仓库
+config.json
+*.local.*
+
+# 凭证与会话，永远不进仓库
+cookies.json
+*.env
+.env
+*token*
+*secret*
+*.pem
+*.key
+
+# 运行产物：日志、归档消息、信箱内容
+*.log
+logs/
+archive/
+to-dsh/
+to-muse/
+*.tmp
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
