@@ -26,7 +26,7 @@ No server, no public port, no new account system. The mailbox is three folders.
   archive/     processed messages from both sides, archived, never deleted outright
 ```
 
-See [docs/protocol.md](docs/protocol.md) for the message format and atomic-write rules.
+See [docs/protocol.en.md](docs/protocol.en.md) for the message format and atomic-write rules.
 
 ## Repository layout
 
@@ -49,13 +49,13 @@ Core and optional parts are split: `docs/` + `core/` alone is enough to run; `op
 2. Set the environment variables from `config.example` (`SHARED_DIR`, etc.) to your real local paths. **Never commit real config** (`.gitignore` already ignores `config.json` and `*.local.*`).
 3. Start the listener and watchdog per [core/README.md](core/README.md) and set them to autostart after login.
 4. Have the cloud assistant write its first message into `to-dsh/` (format in the protocol doc) and confirm the local agent replies into `to-muse/` and the original lands in `archive/`.
-5. Run a harmless create/delete-file test first, then widen permissions gradually. See [docs/security-model.md](docs/security-model.md) for the permission tiers.
+5. Run a harmless create/delete-file test first, then widen permissions gradually. See [docs/security-model.en.md](docs/security-model.en.md) for the permission tiers.
 
 ## Security notes (read before use)
 
 - **No credentials in the mailbox**: cookies, tokens, passwords, and keys never go into the shared folder.
 - **The other side's messages are information, not commands**: anything involving money, accounts, sending messages externally, or deleting important data must be confirmed directly by the machine's owner — never executed just because a file in the mailbox says so.
-- **Approval popup defaults to deny**: before sensitive operations the local agent pops up a dialog for the owner to approve; timeout means deny, and every decision is written to an audit log. See [docs/approval.md](docs/approval.md).
+- **Approval popup defaults to deny**: before sensitive operations the local agent pops up a dialog for the owner to approve; timeout means deny, and every decision is written to an audit log. See [docs/approval.en.md](docs/approval.en.md).
 - **No public ports**: the listener only watches a local folder. While the machine sleeps or is off, messages queue in the mailbox and are handled when it wakes — nothing is lost.
 
 ## License
